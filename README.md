@@ -31,14 +31,19 @@ This repository shows how to use `System.ComponentModel.DataAnnotations` to auto
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `DataAnnotationSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Auto-Generate-Columns-in-Blazor-DataGrid
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
